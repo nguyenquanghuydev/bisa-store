@@ -1,0 +1,38 @@
+# App mẫu thứ ba, cũng là app LỚN NHẤT trong kho: xưởng làm video ngắn cho club và kênh cá nhân.
+# Gói này mang đủ năm thứ một app Bisa có thể có:
+#   - plugin  : mã Python thật, gọi ffmpeg để đọc, cắt ghép, đổi khung, ghép nhạc, xuất phụ đề, cắt ảnh bìa
+#   - skills  : hai sổ tay nghiệp vụ (viết kịch bản chân thực, dựng video ngắn)
+#   - agents  : hai nhân sự AI (Biên kịch, Dựng phim)
+#   - workflow: một quy trình nối hai nhân sự từ ghi chú thô ra file video
+# Có mã Python nên Bisa OS xếp bậc `code`: cài xong ở trạng thái tắt, chủ máy đọc rồi tự bật.
+format: javis-pack
+spec: 1
+
+id: bisa.video-studio
+version: 1.0.0
+name:
+  vi: Xưởng video ngắn
+  en: Short video studio
+description:
+  vi: Từ ghi chú và clip thô (thi công club, trận đấu, review bàn) ra video ngắn 9:16 cho TikTok, Reels, Shorts. Biên kịch viết kịch bản theo trải nghiệm thật, Dựng phim cắt ghép, đổi khung, ghép nhạc và xuất phụ đề bằng ffmpeg trên máy.
+  en: From rough notes and raw clips (club builds, matches, table reviews) to 9:16 short videos for TikTok, Reels and Shorts. A scriptwriter writes from real experience, an editor cuts, reframes, adds music and exports subtitles with ffmpeg on the machine.
+
+author:
+  name: Bisa.vn
+license: MIT
+homepage: https://bisa.vn
+
+compat:
+  app: ">=0.440.0"
+
+provides:
+  plugins:
+    - plugins/bisa-video-studio
+  skills:
+    - skills/kich-ban-video-that
+    - skills/dung-video-ngan
+  agents:
+    - bien-kich-video
+    - dung-phim-video
+  workflows:
+    - san-xuat-video-ngan

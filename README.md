@@ -23,6 +23,7 @@ trong Bisa OS, repo này chỉ lo danh mục và các app.
 |---|---|---|
 | `bisa.table-billing` | Tính tiền bàn bida | Công cụ (có mã Python, chỉ đọc) |
 | `bisa.daily-report` | Báo cáo cuối ngày club | Trợ lý + quy trình + kỹ năng (không có mã) |
+| `bisa.video-studio` | Xưởng video ngắn | Đủ năm phần: plugin ffmpeg, 2 kỹ năng, 2 trợ lý, 1 quy trình |
 
 ## Trỏ Bisa OS vào kho này
 

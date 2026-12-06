@@ -67,6 +67,36 @@
     "sha256": "c7569cdf4392ee6baa693837bbd84b75a217a713b57c51d6292169066d3b4402",
     "size": 8070
    }
+  },
+  {
+   "id": "bisa.video-studio",
+   "kind": "bundle",
+   "category": "video",
+   "category_label": {
+    "vi": "Video",
+    "en": "Video"
+   },
+   "verified": true,
+   "homepage": "https://bisa.vn",
+   "name": {
+    "vi": "Xưởng video ngắn",
+    "en": "Short video studio"
+   },
+   "description": {
+    "vi": "Từ ghi chú và clip thô (thi công club, trận đấu, review bàn) ra video ngắn 9:16 cho TikTok, Reels, Shorts. Biên kịch viết kịch bản theo trải nghiệm thật, Dựng phim cắt ghép, đổi khung, ghép nhạc và xuất phụ đề bằng ffmpeg trên máy.",
+    "en": "From rough notes and raw clips (club builds, matches, table reviews) to 9:16 short videos for TikTok, Reels and Shorts. A scriptwriter writes from real experience, an editor cuts, reframes, adds music and exports subtitles with ffmpeg on the machine."
+   },
+   "version": "1.0.0",
+   "author": {
+    "name": "Bisa.vn"
+   },
+   "tier": "code",
+   "updated": "2026-12-06",
+   "download": {
+    "url": "dist/bisa-video-studio-1.0.0.zip",
+    "sha256": "2fdb26985c151b644ea83dcbbe6d0a8fe2d70b3171a5f970f6785b899468dec1",
+    "size": 13783
+   }
   }
  ]
 }

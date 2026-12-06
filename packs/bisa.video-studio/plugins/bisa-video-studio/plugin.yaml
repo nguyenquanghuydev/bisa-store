@@ -1,0 +1,13 @@
+name: Xưởng video ngắn
+slug: bisa-video-studio
+version: 1.0.0
+description: Đọc thông tin clip, cắt ghép nhiều đoạn thành một video (đổi khung 9:16, 16:9, 1:1), ghép nhạc nền, xuất phụ đề .srt và cắt ảnh bìa. Chạy ffmpeg trên máy, không gửi file đi đâu. File ra nằm trong thư mục Video của bộ não.
+author: Bisa.vn
+enabled: true
+min_mode: readonly
+tools:
+  - bisa_video_thong_tin
+  - bisa_video_dung
+  - bisa_video_phu_de
+  - bisa_video_anh_bia
+hooks: []
