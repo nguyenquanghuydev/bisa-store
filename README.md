@@ -32,9 +32,7 @@ Trong Bisa OS, mục Cài đặt, đặt địa chỉ kho (`packs.store_url`) th
 
     https://raw.githubusercontent.com/nguyenquanghuydev/bisa-store/main/index.json
 
-Repo đang để riêng tư, nên Bisa OS cần một GitHub token có quyền đọc repo này, lưu cho host
-`raw.githubusercontent.com` (Bisa OS gửi token bằng header, không nhét vào URL). Khi mở cho
-club ngoài dùng thì chuyển kho sang chỗ công khai, ví dụ `store.bisa.vn`.
+Repo công khai nên Bisa OS đọc thẳng, không cần token.
 
 ## Làm một app mới
 
