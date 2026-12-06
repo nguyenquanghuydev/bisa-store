@@ -28,7 +28,7 @@ trong Bisa OS, repo này chỉ lo danh mục và các app.
 
 ## Trỏ Bisa OS vào kho này
 
-Trong Bisa OS, mục Cài đặt, đặt địa chỉ kho (`packs.store_url`) thành:
+Bisa OS có mục menu **Bisa Store** (nhóm Kết nối) đọc sẵn địa chỉ này. Muốn đổi thì sửa `packs.bisa_store_url` trong cài đặt:
 
     https://raw.githubusercontent.com/nguyenquanghuydev/bisa-store/main/index.json
 
