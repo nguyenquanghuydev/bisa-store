@@ -1,0 +1,31 @@
+# App mẫu thứ hai của Bisa Store: báo cáo cuối ngày cho chủ club.
+# Khác app Tính tiền bàn ở chỗ gói này KHÔNG có mã Python. Nó chỉ mang ba thứ ghi vào bộ não:
+# một trợ lý (agent), một quy trình (workflow) và một kỹ năng (skill). Vì không chạy mã, Bisa OS
+# xếp nó bậc `data`: cài xong dùng được ngay, không có cảnh báo đỏ, không cần bật tay.
+format: javis-pack
+spec: 1
+
+id: bisa.daily-report
+version: 1.0.0
+name:
+  vi: Báo cáo cuối ngày club
+  en: Club end-of-day report
+description:
+  vi: Trợ lý quản lý ca tổng hợp doanh thu giờ bàn, đồ uống, công suất bàn và giờ cao điểm trong ngày, so với cùng thứ tuần trước, rồi gửi một bản tóm tắt ngắn cho chủ club. Đọc số từ KiotViet nếu đã kết nối.
+  en: A shift-manager assistant that sums table and drink revenue, table utilisation and peak hours for the day, compares with the same weekday last week, and sends the owner a short summary. Reads KiotViet when connected.
+
+author:
+  name: Bisa.vn
+license: MIT
+homepage: https://bisa.vn
+
+compat:
+  app: ">=0.440.0"
+
+provides:
+  agents:
+    - quan-ly-ca-club
+  workflows:
+    - bao-cao-cuoi-ngay-club
+  skills:
+    - skills/bao-cao-cuoi-ngay-club

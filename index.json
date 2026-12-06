@@ -9,6 +9,36 @@
  "_doc": "Danh mục Bisa OS đọc thẳng. Thêm một mục ở đây là mọi máy đang chạy Bisa OS thấy ngay, không cần ra bản cập nhật. Cách làm app: xem docs/LAM-APP.md. Trường _doc và mọi khoá lạ đều bị Bisa OS bỏ qua.",
  "packs": [
   {
+   "id": "bisa.daily-report",
+   "kind": "bundle",
+   "category": "van-hanh-club",
+   "category_label": {
+    "vi": "Vận hành club",
+    "en": "Club operations"
+   },
+   "verified": true,
+   "homepage": "https://bisa.vn",
+   "name": {
+    "vi": "Báo cáo cuối ngày club",
+    "en": "Club end-of-day report"
+   },
+   "description": {
+    "vi": "Trợ lý quản lý ca tổng hợp doanh thu giờ bàn, đồ uống, công suất bàn và giờ cao điểm trong ngày, so với cùng thứ tuần trước, rồi gửi một bản tóm tắt ngắn cho chủ club. Đọc số từ KiotViet nếu đã kết nối.",
+    "en": "A shift-manager assistant that sums table and drink revenue, table utilisation and peak hours for the day, compares with the same weekday last week, and sends the owner a short summary. Reads KiotViet when connected."
+   },
+   "version": "1.0.0",
+   "author": {
+    "name": "Bisa.vn"
+   },
+   "tier": "data",
+   "updated": "2026-12-06",
+   "download": {
+    "url": "dist/bisa-daily-report-1.0.0.zip",
+    "sha256": "52ac17dfcc9ddd4538d9f0ddd1f018166240ce187d96dddf3ead838c03336603",
+    "size": 4803
+   }
+  },
+  {
    "id": "bisa.table-billing",
    "kind": "tool",
    "category": "van-hanh-club",

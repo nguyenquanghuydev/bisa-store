@@ -22,6 +22,7 @@ trong Bisa OS, repo này chỉ lo danh mục và các app.
 | id | Tên | Loại |
 |---|---|---|
 | `bisa.table-billing` | Tính tiền bàn bida | Công cụ (có mã Python, chỉ đọc) |
+| `bisa.daily-report` | Báo cáo cuối ngày club | Trợ lý + quy trình + kỹ năng (không có mã) |
 
 ## Trỏ Bisa OS vào kho này
 
