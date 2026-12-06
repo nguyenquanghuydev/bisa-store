@@ -1,0 +1,31 @@
+# Gói tìm khách cho mảng bán bàn và thi công club. Ý tưởng quy trình học từ Sellbird
+# (github.com/ethanplusai/sellbird): tìm, đọc dấu hiệu nhu cầu, tìm người quyết định, soạn tin cá
+# nhân hoá, chờ chủ duyệt rồi mới gửi. Toàn bộ nội dung viết mới cho ngành bida Việt Nam, không chép
+# mã hay văn bản của Sellbird. Kênh là Zalo, Facebook, điện thoại thay cho email lạnh.
+format: javis-pack
+spec: 1
+
+id: bisa.club-prospecting
+version: 1.0.0
+name:
+  vi: Tìm khách chủ club
+  en: Club owner prospecting
+description:
+  vi: Trợ lý tìm người sắp mở club, club cần thay bàn hoặc nỉ, quán muốn thêm bàn bida; chấm mức phù hợp theo dấu hiệu thật, soạn tin nhắn riêng cho từng người để chủ duyệt rồi mới gửi, ghi lại vào CRM.
+  en: An assistant that finds people opening a billiard club, clubs due for new tables or cloth, and venues adding tables; scores fit from real signals, drafts a personal message for the owner to approve before sending, and logs to the CRM.
+
+author:
+  name: Bisa.vn
+license: MIT
+homepage: https://bisa.vn
+
+compat:
+  app: ">=0.440.0"
+
+provides:
+  agents:
+    - tim-khach-club
+  workflows:
+    - tim-khach-club-hang-tuan
+  skills:
+    - skills/tim-khach-chu-club

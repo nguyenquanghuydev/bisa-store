@@ -9,6 +9,36 @@
  "_doc": "Danh mục Bisa OS đọc thẳng. Thêm một mục ở đây là mọi máy đang chạy Bisa OS thấy ngay, không cần ra bản cập nhật. Cách làm app: xem docs/LAM-APP.md. Trường _doc và mọi khoá lạ đều bị Bisa OS bỏ qua.",
  "packs": [
   {
+   "id": "bisa.club-prospecting",
+   "kind": "bundle",
+   "category": "ban-hang",
+   "category_label": {
+    "vi": "Bán hàng",
+    "en": "Sales"
+   },
+   "verified": true,
+   "homepage": "https://bisa.vn",
+   "name": {
+    "vi": "Tìm khách chủ club",
+    "en": "Club owner prospecting"
+   },
+   "description": {
+    "vi": "Trợ lý tìm người sắp mở club, club cần thay bàn hoặc nỉ, quán muốn thêm bàn bida; chấm mức phù hợp theo dấu hiệu thật, soạn tin nhắn riêng cho từng người để chủ duyệt rồi mới gửi, ghi lại vào CRM.",
+    "en": "An assistant that finds people opening a billiard club, clubs due for new tables or cloth, and venues adding tables; scores fit from real signals, drafts a personal message for the owner to approve before sending, and logs to the CRM."
+   },
+   "version": "1.0.0",
+   "author": {
+    "name": "Bisa.vn"
+   },
+   "tier": "data",
+   "updated": "2026-12-06",
+   "download": {
+    "url": "dist/bisa-club-prospecting-1.0.0.zip",
+    "sha256": "1de20e2543cad9034ed5f4ae79655beadce80d354d3e29e467f85aeb7703e686",
+    "size": 4825
+   }
+  },
+  {
    "id": "bisa.daily-report",
    "kind": "bundle",
    "category": "van-hanh-club",
