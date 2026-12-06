@@ -1,0 +1,10 @@
+name: Tính tiền bàn bida
+slug: bisa-table-billing
+version: 1.0.0
+description: Tính tiền giờ chơi bida theo bảng giá từng khung giờ, làm tròn phút, giảm giá, cộng dịch vụ. Thuần Python chuẩn, chỉ đọc, không gọi mạng.
+author: Bisa.vn
+enabled: true
+min_mode: readonly
+tools:
+  - bisa_tinh_tien_ban
+hooks: []

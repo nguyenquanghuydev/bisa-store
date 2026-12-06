@@ -1,0 +1,29 @@
+# App mẫu đầu tiên của Bisa Store: tính tiền bàn bida theo khung giờ.
+# Một tool chạy được (thuần Python chuẩn, chỉ đọc, không gọi mạng) và một kỹ năng hướng dẫn
+# trợ lý dùng tool đó cho đúng. Đây cũng là gói tham chiếu khi làm app Bisa mới.
+format: javis-pack
+spec: 1
+
+# `id` phải trùng đúng tên thư mục, chữ thường, tiếng Anh. Mọi gói của Bisa mang tiền tố `bisa.`
+id: bisa.table-billing
+version: 1.0.0
+name:
+  vi: Tính tiền bàn bida
+  en: Billiard table billing
+description:
+  vi: Tính tiền giờ chơi theo bảng giá từng khung giờ (giờ thường, giờ vàng, qua đêm), làm tròn phút, giảm giá thành viên, cộng tiền dịch vụ. Trả về bảng chi tiết từng khung để đối chiếu với khách.
+  en: Bill a billiard table by time band (day, peak, overnight), with minute rounding, member discount and service charges. Returns a per-band breakdown to show the customer.
+
+author:
+  name: Bisa.vn
+license: MIT
+homepage: https://bisa.vn
+
+compat:
+  app: ">=0.440.0"
+
+provides:
+  plugins:
+    - plugins/bisa-table-billing
+  skills:
+    - skills/tinh-tien-ban-bida

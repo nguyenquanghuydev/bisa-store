@@ -1,0 +1,42 @@
+{
+ "format": "javis-pack-index",
+ "format_version": 1,
+ "updated": "2026-12-06",
+ "store": {
+  "name": "Bisa Store",
+  "url": "https://bisa.vn"
+ },
+ "_doc": "Danh mục Bisa OS đọc thẳng. Thêm một mục ở đây là mọi máy đang chạy Bisa OS thấy ngay, không cần ra bản cập nhật. Cách làm app: xem docs/LAM-APP.md. Trường _doc và mọi khoá lạ đều bị Bisa OS bỏ qua.",
+ "packs": [
+  {
+   "id": "bisa.table-billing",
+   "kind": "tool",
+   "category": "van-hanh-club",
+   "category_label": {
+    "vi": "Vận hành club",
+    "en": "Club operations"
+   },
+   "verified": true,
+   "homepage": "https://bisa.vn",
+   "name": {
+    "vi": "Tính tiền bàn bida",
+    "en": "Billiard table billing"
+   },
+   "description": {
+    "vi": "Tính tiền giờ chơi theo bảng giá từng khung giờ (giờ thường, giờ vàng, qua đêm), làm tròn phút, giảm giá thành viên, cộng tiền dịch vụ. Trả về bảng chi tiết từng khung để đối chiếu với khách.",
+    "en": "Bill a billiard table by time band (day, peak, overnight), with minute rounding, member discount and service charges. Returns a per-band breakdown to show the customer."
+   },
+   "version": "1.0.0",
+   "author": {
+    "name": "Bisa.vn"
+   },
+   "tier": "code",
+   "updated": "2026-12-06",
+   "download": {
+    "url": "dist/bisa-table-billing-1.0.0.zip",
+    "sha256": "c7569cdf4392ee6baa693837bbd84b75a217a713b57c51d6292169066d3b4402",
+    "size": 8070
+   }
+  }
+ ]
+}
